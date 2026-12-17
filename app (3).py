@@ -263,4 +263,4 @@ with tab3:
     )
 
     similar_trips = df_clean.loc[X_train.index[indices[0]]]
-    st.dataframe(similar_trips, use_container_width=true
+    st.dataframe(similar_trips, use_container_width=True)
